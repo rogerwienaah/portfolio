@@ -273,6 +273,8 @@ html[data-theme="dark"] .todo { background: #3b3214; color: #f1d98a; }
 .album .album-date { flex: none; margin-left: auto; font-size: .78rem; color: rgba(255, 255, 255, .8); white-space: nowrap; }
 
 .album .slide-btn { top: calc(50% - var(--bar-h) / 2); }
+/* video slides: whole clip above the bar, with its own controls */
+.album .slideshow .slide video { position: relative; height: calc(100% - var(--bar-h)); object-fit: contain; background: #000; }
 .card .socials { justify-content: flex-start; }
 
 /* ---------- Justified body text ---------- */

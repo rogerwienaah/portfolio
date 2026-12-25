@@ -8,3 +8,12 @@ Thumbs.db
 # local backups (kept outside the repo)
 *.backup*
 backup*/
+# raw source media kept on this PC only (site uses converted copies)
+*.pptx
+*.HEIC
+*.heic
+assets/img/osu class projects/**/*.mov
+assets/img/osu class projects/**/*.MOV
+assets/img/osu class projects/**/*.mp4
+assets/img/URC pics/robocar.mov
+assets/img/osu class projects/ROB 514 project catch_a_punch/ROB_514__Catch_a_Punch___Use.pdf

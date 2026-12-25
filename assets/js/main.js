@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-// Slideshows: one photo at a time (fade), arrows, dots (data-dots="off" hides them), keyboard and swipe. No autoplay.
+// Slideshows: one photo or video at a time (fade; a video pauses when you move away from it), arrows, dots (data-dots="off" hides them), keyboard and swipe. No autoplay.
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".slideshow").forEach(show => {
     const frame = show.querySelector(".slides");
@@ -44,6 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const show_ = i => {
       cur = (i + slides.length) % slides.length;
       slides.forEach((s, k) => { s.classList.toggle("active", k === cur); s.setAttribute("aria-hidden", k === cur ? "false" : "true"); });
+      slides.forEach((s, k) => { if (k !== cur) s.querySelectorAll("video").forEach(v => v.pause()); });
       const fc = slides[cur].querySelector("figcaption");
       caption.textContent = fc ? fc.textContent : "";
       dots.forEach((d, k) => d.setAttribute("aria-current", k === cur ? "true" : "false"));
