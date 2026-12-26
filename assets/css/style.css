@@ -151,7 +151,7 @@ main.container { flex: 1 0 auto; width: 100%; padding-top: 2.5rem; padding-botto
 }
 .links a:hover { background: var(--accent); color: var(--on-accent); text-decoration: none; }
 .tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .5rem; }
-.tag { font-size: .78rem; background: var(--surface); color: var(--muted); padding: .1rem .55rem; border-radius: 4px; }
+.tag { font-size: .86rem; background: var(--surface); color: var(--muted); padding: .2rem .65rem; border-radius: 4px; }
 @media (max-width: 680px) { .project { grid-template-columns: 1fr; gap: 1rem; } }
 
 /* ---------- Gallery ---------- */
@@ -210,8 +210,9 @@ html[data-theme="dark"] .todo { background: #3b3214; color: #f1d98a; }
 .xp-date { color: var(--muted); font-size: .9rem; white-space: nowrap; }
 .xp-org { margin: .2rem 0 0; }
 .xp-org a { color: var(--accent); }
-.chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .65rem 0 0; }
-.chips span { font-size: .82rem; padding: .2rem .7rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: .35rem; margin: .65rem 0 0; }
+/* Same rectangular look as the project .tag boxes */
+.chips span { font-size: .86rem; padding: .2rem .65rem; border-radius: 4px; background: var(--surface); color: var(--muted); }
 .chips.highlight span { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
 .skill-rows { display: grid; grid-template-columns: 120px 1fr; gap: .7rem 1rem; margin: 0; align-items: start; }
 .skill-rows dt { color: var(--muted); font-size: .9rem; padding-top: .3rem; }
